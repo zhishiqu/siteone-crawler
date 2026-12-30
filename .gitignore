@@ -1,6 +1,7 @@
 /target
 /tmp/
 /dist/
+/clones/
 /plans/
 /docs/superpowers/
 *.swp
